@@ -1,0 +1,18 @@
+indicador,valor,unidad_o_detalle
+Registros iniciales,995,registros
+Variables iniciales,27,variables
+Registros tras tratamiento de nulos,993,registros
+Registros de la muestra analítica final,825,registros
+Países representados en la muestra final,44,países
+Tipos de canal representados,14,tipos
+País más frecuente,United States,282 canales
+Tipo de canal más frecuente,Entertainment,273 canales
+Suscriptores - mínimo,12300000,suscriptores
+Suscriptores - mediana,17600000,suscriptores
+Suscriptores - máximo,245000000,suscriptores
+Vistas - mínimo,20563378,vistas
+Vistas - mediana,7867056346,vistas
+Vistas - máximo,228000000000,vistas
+Mayor ingreso anual - mínimo,10900,USD estimados
+Mayor ingreso anual - mediana,3900000,USD estimados
+Mayor ingreso anual - máximo,163400000,USD estimados
